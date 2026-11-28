@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PC Phone Finder — Ring your phone from your PC</title>
+  <meta name="description" content="Can't find your phone? Click once on your PC and your phone rings loudly, even in silent mode. No account, no ads, nothing leaves your home Wi-Fi." />
+  <meta name="theme-color" content="#2563eb" />
+  <meta property="og:title" content="PC Phone Finder" />
+  <meta property="og:description" content="Click once on your PC. Your phone rings — even in silent mode." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
+  <link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./">
+        <img src="assets/icon.svg" alt="" />
+        <span data-i18n="brand">PC Phone Finder</span>
+      </a>
+      <nav class="nav">
+        <a href="#how" data-i18n="navHow">How it works</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+        <a href="privacy/" data-i18n="navPrivacy">Privacy</a>
+        <button id="lang-btn" class="lang" type="button">한국어</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="eyebrow" data-i18n="eyebrow">One click. Your phone rings.</span>
+          <h1 data-i18n-html="heroTitle">Can't find your phone?<br />Click once on your PC.</h1>
+          <p class="lead" data-i18n="heroSub">Your phone rings loudly, even in silent mode, so you can find it in seconds. No account. No ads. Nothing leaves your home Wi-Fi.</p>
+
+          <div class="ctas">
+            <a id="btn-win" class="btn primary soon" aria-disabled="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5.6 10.5 4.5v7H3zM11.5 4.4 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.4zM11.5 12.5H21V21l-9.5-1.4z"/></svg>
+              <span class="label">Coming soon to Microsoft Store</span>
+            </a>
+            <a id="btn-android" class="btn secondary soon" aria-disabled="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>
+              <span class="label">Coming soon to Google Play</span>
+            </a>
+          </div>
+          <p id="mobile-note" class="note" data-i18n="mobileNote">You're on a phone right now. To install the Windows app, open this page on your PC.</p>
+        </div>
+
+        <div class="art">
+          <svg viewBox="0 0 560 380" role="img" data-i18n-aria="artAlt" aria-label="A click on the PC makes the phone ring">
+            <defs>
+              <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#2563EB" />
+                <stop offset="1" stop-color="#4F46E5" />
+              </linearGradient>
+            </defs>
+
+            <!-- PC monitor -->
+            <rect x="16" y="36" width="330" height="222" rx="18" fill="var(--surface)" stroke="var(--border)" stroke-width="2" />
+            <rect x="32" y="52" width="298" height="178" rx="10" fill="var(--soft)" />
+            <rect x="196" y="96" width="46" height="46" rx="12" fill="var(--border)" opacity=".75" />
+            <rect x="258" y="96" width="46" height="46" rx="12" fill="var(--border)" opacity=".45" />
+            <rect x="196" y="160" width="46" height="46" rx="12" fill="var(--border)" opacity=".45" />
+            <g transform="translate(82 88) scale(.6)">
+              <rect width="108" height="108" rx="24" fill="url(#hg)" />
+              <circle cx="54" cy="54" r="31" fill="none" stroke="#fff" stroke-opacity=".33" stroke-width="3.5" />
+              <circle cx="54" cy="54" r="22" fill="none" stroke="#fff" stroke-opacity=".53" stroke-width="3.5" />
+              <path d="M43 35h22q3 0 3 3v32q0 3-3 3H43q-3 0-3-3V38q0-3 3-3z" fill="#fff" />
+              <path d="M44.5 40h19q1.5 0 1.5 1.5v23q0 1.5-1.5 1.5h-19q-1.5 0-1.5-1.5v-23q0-1.5 1.5-1.5z" fill="#2563EB" />
+              <circle cx="54" cy="53" r="3.5" fill="#fff" />
+            </g>
+            <rect x="80" y="162" width="70" height="9" rx="4.5" fill="var(--border)" />
+            <circle class="click" cx="132" cy="138" r="18" fill="none" stroke="var(--accent)" stroke-width="3" />
+            <path transform="translate(128 132)" d="M0 0v28l7.5-6.5 5.2 11.5 5.4-2.4-5.1-11.4H23z" fill="var(--text)" stroke="var(--surface)" stroke-width="2" stroke-linejoin="round" />
+            <path d="M150 258h62l10 36h-82z" fill="var(--border)" />
+            <rect x="118" y="292" width="126" height="10" rx="5" fill="var(--border)" />
+
+            <!-- signal -->
+            <path class="flow" d="M300 70 C 350 14, 428 20, 456 96" fill="none" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="2 12" />
+
+            <!-- sound rings -->
+            <circle class="ring" cx="458" cy="223" r="92" fill="none" stroke="var(--accent)" stroke-width="3" opacity=".5" />
+            <circle class="ring r2" cx="458" cy="223" r="92" fill="none" stroke="var(--accent-2)" stroke-width="3" opacity=".5" />
+
+            <!-- phone -->
+            <g class="phone">
+              <rect x="402" y="112" width="112" height="222" rx="22" fill="#0f172a" />
+              <rect x="409" y="119" width="98" height="208" rx="16" fill="url(#hg)" />
+              <circle cx="458" cy="168" r="5" fill="#fff" />
+              <path d="M458 171c-15 0-25 11-25 27v16l-8 11h66l-8-11v-16c0-16-10-27-25-27z" fill="#fff" />
+              <circle cx="458" cy="233" r="7" fill="#fff" />
+              <path d="M419 186q-8 14 0 30M497 186q8 14 0 30" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8" />
+              <rect x="420" y="278" width="76" height="26" rx="13" fill="#fff" />
+              <rect x="438" y="288" width="40" height="6" rx="3" fill="#2563EB" opacity=".55" />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <h2 class="section-title" data-i18n="howTitle">Set up in 3 steps</h2>
+        <div class="steps">
+          <div class="card step">
+            <div class="num">1</div>
+            <h3 data-i18n="s1t">Install the phone app</h3>
+            <p data-i18n="s1d">Get PC Phone Finder for Android from Google Play and open it once.</p>
+          </div>
+          <div class="card step">
+            <div class="num">2</div>
+            <h3 data-i18n="s2t">Install it on your PC</h3>
+            <p data-i18n="s2d">On your PC, open this page and press the Windows button. The PC app finds your phone by itself.</p>
+          </div>
+          <div class="card step">
+            <div class="num">3</div>
+            <h3 data-i18n="s3t">Tap “Accept” on your phone</h3>
+            <p data-i18n="s3d">Check that the code on both screens matches, then tap Accept. That's it — next time, just click the icon on your PC.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2 class="section-title" data-i18n="featTitle">Made to be simple</h2>
+        <div class="features">
+          <div class="card feature">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></div>
+            <div>
+              <h3 data-i18n="f1t">Rings even on silent</h3>
+              <p data-i18n="f1d">Plays an alarm sound with vibration and a blinking flashlight, then stops by itself after a while.</p>
+            </div>
+          </div>
+          <div class="card feature">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
+            <div>
+              <h3 data-i18n="f2t">No sign-up, no ads</h3>
+              <p data-i18n="f2d">No account, no login, no tracking. Install it and it just works.</p>
+            </div>
+          </div>
+          <div class="card feature">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M9.5 15.5a3.5 3.5 0 0 1 5 0"/></svg></div>
+            <div>
+              <h3 data-i18n="f3t">Stays inside your home</h3>
+              <p data-i18n="f3d">Works only between your own PC and phone on the same Wi-Fi. There is no cloud server.</p>
+            </div>
+          </div>
+          <div class="card feature">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h12l-3.5-3.5M17 16H5l3.5 3.5"/></svg></div>
+            <div>
+              <h3 data-i18n="f4t">Stop it from either side</h3>
+              <p data-i18n="f4d">Tap “Found it!” on the phone, or click the icon on your PC again.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <h2 class="section-title" data-i18n="faqTitle">Questions</h2>
+        <div class="faq">
+          <details>
+            <summary data-i18n="q1">Do my PC and phone need the same Wi-Fi?</summary>
+            <p data-i18n="a1">Yes. Both need to be on the same home router. A PC connected by cable to that router is fine too.</p>
+          </details>
+          <details>
+            <summary data-i18n="q2">Is it safe?</summary>
+            <p data-i18n="a2">A PC can ring your phone only after you approve it on the phone, with a matching code shown on both screens. Every ring is checked with a secret key made during that pairing, and signals stay inside your local network.</p>
+          </details>
+          <details>
+            <summary data-i18n="q3">Does it ring when the phone screen is off?</summary>
+            <p data-i18n="a3">Yes. If your phone limits apps running in the background, the app shows you which setting to change.</p>
+          </details>
+          <details>
+            <summary data-i18n="q4">Can I connect more than one phone?</summary>
+            <p data-i18n="a4">Yes. You can connect several phones to one PC and choose which one to ring.</p>
+          </details>
+          <details>
+            <summary data-i18n="q5">Which computers does it work on?</summary>
+            <p data-i18n="a5">Windows 10 and Windows 11 PCs.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span data-i18n="footerNote">PC Phone Finder — no servers, no accounts, no ads.</span>
+      <a href="privacy/" data-i18n="footerPrivacy">Privacy Policy</a>
+    </div>
+  </footer>
+
+  <script>
+    // Store links: paste the real URLs here once the store pages exist.
+    window.PPF_LINKS = {
+      windows: "", // Microsoft Store (web installer or app page)
+      android: ""  // Google Play
+    };
+
+    window.I18N = {
+      en: {
+        _title: "PC Phone Finder — Ring your phone from your PC",
+        _desc: "Can't find your phone? Click once on your PC and your phone rings loudly, even in silent mode. No account, no ads, nothing leaves your home Wi-Fi.",
+        brand: "PC Phone Finder",
+        navHow: "How it works", navFaq: "FAQ", navPrivacy: "Privacy",
+        eyebrow: "One click. Your phone rings.",
+        heroTitle: "Can't find your phone?<br />Click once on your PC.",
+        heroSub: "Your phone rings loudly, even in silent mode, so you can find it in seconds. No account. No ads. Nothing leaves your home Wi-Fi.",
+        ctaWin: "Get it free for Windows", soonWin: "Coming soon to Microsoft Store",
+        ctaAndroid: "Get the phone app (Android)", soonAndroid: "Coming soon to Google Play",
+        mobileNote: "You're on a phone right now. To install the Windows app, open this page on your PC.",
+        artAlt: "A click on the PC makes the phone ring",
+        howTitle: "Set up in 3 steps",
+        s1t: "Install the phone app", s1d: "Get PC Phone Finder for Android from Google Play and open it once.",
+        s2t: "Install it on your PC", s2d: "On your PC, open this page and press the Windows button. The PC app finds your phone by itself.",
+        s3t: "Tap “Accept” on your phone", s3d: "Check that the code on both screens matches, then tap Accept. That's it — next time, just click the icon on your PC.",
+        featTitle: "Made to be simple",
+        f1t: "Rings even on silent", f1d: "Plays an alarm sound with vibration and a blinking flashlight, then stops by itself after a while.",
+        f2t: "No sign-up, no ads", f2d: "No account, no login, no tracking. Install it and it just works.",
+        f3t: "Stays inside your home", f3d: "Works only between your own PC and phone on the same Wi-Fi. There is no cloud server.",
+        f4t: "Stop it from either side", f4d: "Tap “Found it!” on the phone, or click the icon on your PC again.",
+        faqTitle: "Questions",
+        q1: "Do my PC and phone need the same Wi-Fi?", a1: "Yes. Both need to be on the same home router. A PC connected by cable to that router is fine too.",
+        q2: "Is it safe?", a2: "A PC can ring your phone only after you approve it on the phone, with a matching code shown on both screens. Every ring is checked with a secret key made during that pairing, and signals stay inside your local network.",
+        q3: "Does it ring when the phone screen is off?", a3: "Yes. If your phone limits apps running in the background, the app shows you which setting to change.",
+        q4: "Can I connect more than one phone?", a4: "Yes. You can connect several phones to one PC and choose which one to ring.",
+        q5: "Which computers does it work on?", a5: "Windows 10 and Windows 11 PCs.",
+        footerNote: "PC Phone Finder — no servers, no accounts, no ads.",
+        footerPrivacy: "Privacy Policy"
+      },
+      ko: {
+        _title: "폰 파인더 — PC에서 클릭 한 번으로 폰 울리기",
+        _desc: "폰이 안 보일 때 PC에서 한 번만 클릭하면 무음 모드여도 폰이 크게 울려요. 회원가입·광고 없이, 집 와이파이 안에서만 동작해요.",
+        brand: "폰 파인더",
+        navHow: "사용 방법", navFaq: "자주 묻는 질문", navPrivacy: "개인정보",
+        eyebrow: "클릭 한 번이면 폰이 울려요",
+        heroTitle: "폰이 안 보일 때,<br />PC에서 한 번만 클릭하세요.",
+        heroSub: "무음 모드여도 폰이 크게 울려서 금방 찾을 수 있어요. 회원가입도 광고도 없고, 집 와이파이 밖으로는 아무것도 나가지 않아요.",
+        ctaWin: "Windows용 무료 설치", soonWin: "Microsoft Store 출시 준비 중",
+        ctaAndroid: "폰 앱 받기 (안드로이드)", soonAndroid: "Google Play 출시 준비 중",
+        mobileNote: "지금 휴대폰으로 보고 계세요. PC 앱은 PC에서 이 페이지를 열어 설치해 주세요.",
+        artAlt: "PC에서 클릭하면 휴대폰이 울리는 그림",
+        howTitle: "3단계면 끝",
+        s1t: "폰에 앱 설치", s1d: "Google Play에서 '폰 파인더'를 받아 한 번 열어 주세요.",
+        s2t: "PC에 설치", s2d: "PC에서 이 페이지를 열고 Windows 버튼을 누르세요. PC 앱이 폰을 알아서 찾아요.",
+        s3t: "폰에서 [수락] 누르기", s3d: "두 화면에 뜬 코드가 같은지 보고 [수락]을 누르면 끝. 다음부터는 PC 아이콘만 클릭하면 돼요.",
+        featTitle: "누구나 쉽게",
+        f1t: "무음이어도 울려요", f1d: "알람 소리에 진동과 플래시 깜빡임까지. 시간이 지나면 알아서 멈춰요.",
+        f2t: "가입·광고 없음", f2d: "계정도 로그인도 추적도 없어요. 설치하면 바로 쓸 수 있어요.",
+        f3t: "집 안에서만 동작", f3d: "같은 와이파이의 내 PC와 내 폰끼리만 신호를 주고받아요. 외부 서버가 없어요.",
+        f4t: "어느 쪽에서든 멈춤", f4d: "폰에서 [찾았어요]를 누르거나, PC 아이콘을 한 번 더 클릭하세요.",
+        faqTitle: "자주 묻는 질문",
+        q1: "PC와 폰이 같은 와이파이여야 하나요?", a1: "네. 둘 다 같은 공유기에 연결되어 있어야 해요. PC는 그 공유기에 유선으로 연결되어 있어도 괜찮아요.",
+        q2: "안전한가요?", a2: "두 화면에 뜬 코드를 확인하고 폰에서 [수락]한 PC만 폰을 울릴 수 있어요. 연결할 때 만든 비밀 키로 모든 호출을 확인하고, 신호는 집 안 네트워크에서만 오가요.",
+        q3: "폰 화면이 꺼져 있어도 울리나요?", a3: "네. 폰이 백그라운드 앱을 제한하고 있으면 어떤 설정을 바꾸면 되는지 앱이 알려 드려요.",
+        q4: "폰을 여러 대 연결할 수 있나요?", a4: "네. PC 한 대에 여러 폰을 연결하고, 울릴 폰을 고를 수 있어요.",
+        q5: "어떤 컴퓨터에서 되나요?", a5: "Windows 10, Windows 11 PC에서 쓸 수 있어요.",
+        footerNote: "폰 파인더 — 서버 없음 · 계정 없음 · 광고 없음",
+        footerPrivacy: "개인정보처리방침"
+      }
+    };
+
+    window.onLangApplied = function (lang, d) {
+      function setBtn(id, url, onKey, soonKey) {
+        var a = document.getElementById(id);
+        if (!a) return;
+        var label = a.querySelector(".label");
+        if (url) {
+          a.href = url;
+          a.classList.remove("soon");
+          a.removeAttribute("aria-disabled");
+          label.textContent = d[onKey];
+        } else {
+          a.removeAttribute("href");
+          a.classList.add("soon");
+          a.setAttribute("aria-disabled", "true");
+          label.textContent = d[soonKey];
+        }
+      }
+      setBtn("btn-win", window.PPF_LINKS.windows, "ctaWin", "soonWin");
+      setBtn("btn-android", window.PPF_LINKS.android, "ctaAndroid", "soonAndroid");
+    };
+
+    (function () {
+      var isPhone = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+      if (isPhone) document.getElementById("mobile-note").classList.add("show");
+    })();
+  </script>
+  <script src="assets/lang.js"></script>
+</body>
+</html>
